@@ -23,8 +23,6 @@ void print_string_2(char *text) {
 
 
 int main(void) {
-    print_string_1("word");
-    print_string_2("word");
-    
+   
     return 0;
 }

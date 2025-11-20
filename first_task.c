@@ -22,8 +22,24 @@ Complete the program to print the first 10 elements of the sequences! For arithm
 
 
 #include <stdio.h>
-
+ int arthmetic_seq(int n , int start , int diff){
+  if(n==1)
+  return start;
+  return arthmetic_seq(n-1, start,diff);
+ }
+ int geometric(int n, int start, int q){
+  if(n==1)
+  return start;
+  return geometric(n-1, start, q)*q;
+ }
 int main(){
+  for(int i=1;i<=10 ;i++)
+  printf("%d", arthmetic_seq(i , 1 , 5));
+  printf("\n");
+
+  for (int i =1; i <=10; i++)
+  printf("%d",geometric(i,2,2)),
+  printf("\n");
 
 
   return 0;
